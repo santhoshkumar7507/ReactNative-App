@@ -72,7 +72,7 @@ export default function RootLayout() {
         propsToCapture: ['testID'],
       }}
     >
-      <ClerkProvider publishableKey={publishableKey} tokenCache={tokenCache}>
+      <ClerkProvider publishableKey={publishableKey}>
         <RootLayoutContent />
       </ClerkProvider>
     </PostHogProvider>
